@@ -1,6 +1,6 @@
 MATERIAL PUBLICITARIO
-Diego Palacios - Desarrollador Web y Movil
-www.dfpalacios.cloud - WhatsApp 313 746 4587 - Cali, Valle del Cauca
+Diego Palacios - Ingeniero Electronico
+www.dfpalacios.cloud - WhatsApp 313 746 4587
 
 CONTENIDO
   index.html ........ galeria: abrala con doble clic, o subala a un hosting
@@ -23,57 +23,54 @@ PIEZAS
   E  Post 1080 x 1080 px ........... redes sociales
 
 A QUIEN LE HABLA
-  El lector es el dueno de un negocio pequeno, no alguien que contrata
-  programadores. Los 4 sellos dorados responden a sus 4 miedos:
+  Al dueno o administrador de un negocio, no a alguien que contrata
+  programadores. Trato de "usted", tono formal y sin jerga tecnica.
+  Los 4 sellos del cartel responden a sus dudas:
 
-    Quien es este senor?          -> Desarrollo profesional
-    Y si no me funciona?          -> Se entrega funcionando
-    Yo como la manejo?            -> Le ensenamos a usarla
-    Y despues me deja tirado?     -> Soporte despues de entregar
+    Quien me atiende?             -> Atencion personalizada
+    Yo como la manejo?            -> Capacitacion incluida
+    Y despues me deja solo?       -> Soporte posventa
+    Y si mi negocio crece?        -> Servicios en la nube
 
   NO se usa vocabulario de hoja de vida (QA Automation, Full-Stack,
-  pruebas automatizadas). A un tendero no le dice nada aunque sea cierto.
+  pruebas automatizadas) ni siglas que el cliente no conoce (SEO, SSL,
+  CCTV). Se dice lo que el cliente obtiene:
+    "Visibilidad en busquedas y Google Maps", "Conexion segura",
+    "Camaras de seguridad", "Videovigilancia".
 
-  Si queda, porque si le sirve a un comerciante:
-    "caja con IVA" ...... facturacion real
-    "servidor propio" ... su pagina no depende de terceros
+LA NUBE
+  Por recomendacion recibida: las empresas estan dejando de comprar
+  servidores propios (que hay que renovar cada pocos anos) y pasan a la
+  nube, donde se paga por consumo y se crece cuando crecen los clientes.
+  Por eso aparecen "Hosting y servicios en la nube" y "Modernizacion y
+  migracion a la nube", y la marca dice SOFTWARE - NUBE - REDES.
+
+CONTACTO
+  El numero siempre lleva la palabra WHATSAPP: los clientes prefieren
+  escribir antes que llamar, y asi se les invita a hacerlo.
+  No se promete tiempo de respuesta: un compromiso asi arriesga la
+  imagen si un dia no se cumple, y aporta poco.
 
 LO QUE SE PROMETE
-  Ninguna pieza dice "sin plantillas" ni "desarrollo desde cero".
-  Las bases sobre las que usted construye son una VENTAJA: permiten
-  entregar mas rapido y mas barato sobre codigo ya probado.
-
-  Lo que se promete es ADAPTACION, no un proceso de fabricacion:
-    "Ajustada a su marca, sus productos y su contenido."
-  Es cierto y verificable: si el cliente pregunta como lo hace,
-  la respuesta no contradice el volante.
-
-  En aplicaciones dice "Android, iOS o aplicacion web instalable"
-  en lugar de prometer las dos tiendas.
-
-LENGUAJE: DOS NIVELES
-  Cada servicio se lee en dos alturas.
-    TITULO   -> lo entiende cualquier comerciante
-                "Buen posicionamiento en Google"
-    DETALLE  -> le habla a quien sabe del tema
-                "SEO local y Perfil de Empresa"
-
-  Terminos tecnicos que si aparecen, en la linea de detalle:
-    SEO local, Perfil de Empresa, dominio, hosting, correo corporativo,
-    certificado SSL, Android e iOS, responsive, migracion,
-    optimizacion de velocidad, redes, CCTV.
+  Se promete ADAPTACION a la marca y a los productos del cliente, no un
+  proceso de fabricacion. En aplicaciones dice "Android, iOS o aplicacion
+  web" en lugar de prometer las dos tiendas.
 
 PALETA (cada color tiene una funcion fija)
   #102A4C  Azul zafiro ..... fondo principal / titulares sobre papel
   #070D18  Tinta ........... profundidad del degradado
-  #2563EB  Azul primario ... botones, enlaces, enfasis
-  #38D6D0  Aqua ............ acento, SOLO sobre fondo oscuro
-  #E8B54A  Oro ............. credencial y sellos de confianza, SOLO sobre oscuro
+  #1D4FD7  Azul primario ... enfasis en la version clara
+  #38D6D0  Aqua ............ SOLO lo importante: logo, "SU NEGOCIO",
+                             cotizacion sin costo y el cursor del carrito
+  #E8B54A  Oro ............. sellos de confianza, SOLO sobre oscuro
+  #25D366  Verde ........... exclusivo de WhatsApp
   #F6F7F5  Papel calido .... fondo de la version clara
+  Textos secundarios, iconos de servicios y adornos van en tonos neutros
+  para que el aqua no se repita.
 
-  REGLA: el aqua y el oro nunca van sobre fondo claro; ahi no alcanzan
-  el contraste minimo. Sobre papel se usan zafiro, azul primario y grafito.
-  Todas las combinaciones usadas superan el minimo WCAG AA (4,5:1).
+  REGLA: el aqua y el oro nunca van como texto sobre fondo claro; ahi no
+  alcanzan el contraste minimo. Todas las combinaciones de texto usadas
+  superan el minimo WCAG AA (4,5:1).
 
 TIPOGRAFIAS
   Titulares en Montserrat ExtraBold, textos en Inter.
@@ -111,5 +108,5 @@ PARA PUBLICAR LA GALERIA EN INTERNET
   No necesita servidor ni base de datos.
 
 LOS CODIGOS QR SON REALES
-  QR blanco/negro -> abre www.dfpalacios.cloud
-  QR junto al icono verde -> abre WhatsApp al 313 746 4587
+  Todos los QR abren www.dfpalacios.cloud (el portafolio).
+  El WhatsApp va escrito en el boton verde.
