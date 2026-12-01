@@ -33,17 +33,22 @@ A QUIEN LE HABLA
     Y si mi negocio crece?        -> Servicios en la nube
 
   NO se usa vocabulario de hoja de vida (QA Automation, Full-Stack,
-  pruebas automatizadas) ni siglas que el cliente no conoce (SEO, SSL,
-  CCTV). Se dice lo que el cliente obtiene:
-    "Visibilidad en busquedas y Google Maps", "Conexion segura",
-    "Camaras de seguridad", "Videovigilancia".
+  pruebas automatizadas) ni siglas que el cliente no conoce (SEO, SSL).
+  Se dice lo que el cliente obtiene:
+    "Visibilidad en busquedas y Google Maps", "Conexion segura".
+
+ENFOQUE
+  Solo desarrollo de software: sitios web, tiendas, apps, software de
+  gestion, chatbots y automatizacion, hosting en la nube y mantenimiento. Camaras, redes y soporte
+  de equipos NO van en la publicidad; se ofrecen en conversacion.
+  El titulo Ingeniero Electronico siempre va junto al nombre.
 
 LA NUBE
   Por recomendacion recibida: las empresas estan dejando de comprar
   servidores propios (que hay que renovar cada pocos anos) y pasan a la
   nube, donde se paga por consumo y se crece cuando crecen los clientes.
   Por eso aparecen "Hosting y servicios en la nube" y "Modernizacion y
-  migracion a la nube", y la marca dice SOFTWARE - NUBE - REDES.
+  migracion a la nube", y junto al logo dice DESARROLLO DE SOFTWARE Y ADMINISTRACION DE SISTEMAS.
 
 CONTACTO
   El numero siempre lleva la palabra WHATSAPP: los clientes prefieren
